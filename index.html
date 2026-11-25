@@ -9,116 +9,120 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
     </head>
 
-    <body class="page-layout">
-        <div>
-            <header class="hero">
-                <img src="images/backdrop.webp"
-                    alt="Backdrop of anime-style city with tall skyscrapers looking up at the sky from street"
-                    width="591" height="394">
-                
-                <div class="hero-content">
-                    <h1>Anime Haven</h1>
-                    <p>For all things Anime</p>
-                </div>
-            </header>
-            
-            <nav>
-                <ul class="content">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="">Products</a></li>
-                    <li><a href="about.html">About</a></li>
-                </ul>
-            </nav>
-        </div>
-
-        
-        <main>
-            <section class="padded content split">
-                <div>
-                    <h2>Welcome!</h2>
-                    <p>We're glad to have you. Anime haven has been working tirelessly since 2026 to bring anime and manga lovers together. No matter your tastes, we're sure we have just the perfect thing for you so why not stay a while and have a look around? We offer anime merch on popular characters as well as reviews on the latest manga!</p>
+    <body>
+        <div id="mouse-follow"></div>
+        <div class="page-layout">
+            <div>
+                <header class="hero">
+                    <img src="images/backdrop.webp"
+                        alt="Backdrop of anime-style city with tall skyscrapers looking up at the sky from street"
+                        width="591" height="394">
                     
-                    <a class="button" href="about.html">More About Us</a>
-                </div>
-                <div>
-                    <img 
-                        src="images/cat.webp"
-                        alt="Close-up of an anime style cat with white and light brown fur in a forest with pink flowers"
-                        width="591" height="591">
-                </div>
-            </section>
-
-            <section class="accent">
-                <div class="padded content">
-                    <h2>Our Store</h2>
-                    <p>Check out our store below, we have a range of anime merch</p>
-                    <div class="product-grid">
-                        <div>
-                            <img src="images/wallbrick.webp"
-                                alt="anime girl painted on brick wall">
-                        </div>
-                        <div>
-                            <img src="images/controllergames.webp"
-                            alt="games controllers on table with pokemon">
-
-                        </div>
-                        <div>
-                            <img src="images/luffy.webp"
-                                alt="closeup of Luffy from One Piece">
-                        </div>
+                    <div class="hero-content">
+                        <h1>Anime Haven</h1>
+                        <p>For all things Anime</p>
                     </div>
-                    <a class="button">View Store Products</a>
-                </div>
+                </header>
+                
+                <nav>
+                    <ul class="content">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </nav>
+            </div>
 
-
-            </section>
-
-
-            <section class="padded content">
-                <h2>FAQ</h2>
-                <summary>
-                    <details>
-                        <summary>Where are We based?</summary>
-                        <p>We are based in Dublin, Ireland</p>
-                    </details>
-                    <details>
-                        <summary>How Can you be Contacted</summary>
-                        <p>We take enquiries via email or through our forms on the contact page.</p>
-                    </details>
-                    <details>
-                        <summary>What do you sell?</summary>
-                        <p>We sell anime merch ranging from apparel like shirts and shoes to knick-knacks like figureens and cups</p>
-                    </details>
-                    <details>
-                        <summary>Can I order In person</summary>
-                        <p>Unfortunately, our store is online-only at the moment but we are looking to expand to real locations around Ireland so stay tuned!</p>
-                    </details>
-                </summary>
-                <p>Check out our store below, we have a range of anime merch</p>
-
-                <a class="button" href="about.html">See More</a>
-            </section>
-            <section class="content">
-                <img src="images/sakura.webp"
-                    alt="pink sakura tree on cliff edge overlooking ocean"
-                    width="1170" height="780">
-            </section>
-            <section class="padded content">
-                <h2>Contact</h2>
-
-                <p>Check out our store below, we have a range of anime merch</p>
-
-                <a class="button" href="about.html">Go To Contact Page</a>
-            </section>
             
-            
-            
-        </main>
+            <main>
+                <section class="padded content split">
+                    <div>
+                        <h2>Welcome!</h2>
+                        <p>We're glad to have you. Anime haven has been working tirelessly since 2026 to bring anime and manga lovers together. No matter your tastes, we're sure we have just the perfect thing for you so why not stay a while and have a look around? We offer anime merch on popular characters as well as reviews on the latest manga!</p>
+                        
+                        <a class="button" href="about.html">More About Us</a>
+                    </div>
+                    <div>
+                        <img 
+                            src="images/cat.webp"
+                            alt="Close-up of an anime style cat with white and light brown fur in a forest with pink flowers"
+                            width="591" height="591">
+                    </div>
+                </section>
 
-        <footer>
-            
-        </footer>
+                <section class="accent">
+                    <div class="padded content">
+                        <h2>Our Store</h2>
+                        <p>Check out our store below, we have a range of anime merch</p>
+                        <div class="product-grid">
+                            <div>
+                                <img src="images/wallbrick.webp"
+                                    alt="anime girl painted on brick wall">
+                            </div>
+                            <div>
+                                <img src="images/controllergames.webp"
+                                alt="games controllers on table with pokemon">
+
+                            </div>
+                            <div>
+                                <img src="images/luffy.webp"
+                                    alt="closeup of Luffy from One Piece">
+                            </div>
+                        </div>
+                        <a class="button">View Store Products</a>
+                    </div>
+
+
+                </section>
+
+
+                <section class="padded content">
+                    <h2>FAQ</h2>
+                    <summary>
+                        <details>
+                            <summary>Where are We based?</summary>
+                            <p>We are based in Dublin, Ireland</p>
+                        </details>
+                        <details>
+                            <summary>How Can you be Contacted</summary>
+                            <p>We take enquiries via email or through our forms on the contact page.</p>
+                        </details>
+                        <details>
+                            <summary>What do you sell?</summary>
+                            <p>We sell anime merch ranging from apparel like shirts and shoes to knick-knacks like figureens and cups</p>
+                        </details>
+                        <details>
+                            <summary>Can I order In person</summary>
+                            <p>Unfortunately, our store is online-only at the moment but we are looking to expand to real locations around Ireland so stay tuned!</p>
+                        </details>
+                    </summary>
+                    <p>Check out our store below, we have a range of anime merch</p>
+
+                    <a class="button" href="about.html">See More</a>
+                </section>
+                <section class="content">
+                    <img src="images/sakura.webp"
+                        alt="pink sakura tree on cliff edge overlooking ocean"
+                        width="1170" height="780">
+                </section>
+                <section class="padded content">
+                    <h2>Contact</h2>
+
+                    <p>Check out our store below, we have a range of anime merch</p>
+
+                    <a class="button" href="about.html">Go To Contact Page</a>
+                </section>
+                
+                
+                
+            </main>
+
+            <footer>
+                
+            </footer>
+        </div>
     </body>
 </html>

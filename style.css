@@ -2,6 +2,21 @@
     box-sizing: border-box;
 }
 
+#mouse-follow {
+    position:fixed;
+    width: 5rem;
+    height: 5rem;
+    --bacdkground-color: blue;
+    z-index: 1;
+    bottom: 0;
+    left:0;
+
+    background-image: url("/images/cat-right.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    image-rendering: crisp-edges;
+}
+
 :root {
     /* Styling Variables*/
     --header-font: 'Unbounded', system-ui;
@@ -92,6 +107,14 @@ h2::before {
     block-size: 1em;
     margin-inline-end: .25em;
     background-color: var(--text-color);
+    transition: 
+    inline-size 100ms ease,
+    block-size 100ms ease;
+}
+
+section:has(*:hover) h2::before {
+    inline-size: 1em;
+    block-size: .2em;
 }
 
 ul {
@@ -102,7 +125,23 @@ ul {
 
 ul li {
     display:inline-block;
+    width: fit-content;
 }
+
+ul a {
+    display: inline-block;
+    text-decoration: none;
+    padding: .25rem 1.5rem;
+
+    transition: background-color 200ms ease;
+}
+
+ul a:hover {
+    text-align: center;
+    background-color: antiquewhite;
+    width: 150px;
+}
+
 
 .form-group {
     border-radius: 1rem;
@@ -127,16 +166,21 @@ input[type='submit']:hover {
 }
 
 .button {
+    display: inline-block;
     padding: .5rem 1rem;
     background-color: var(--button-color);
     border-radius: 1rem;
     text-decoration: none;
     color:var(--text-color);
+    transition: 
+        background-color 100ms linear,
+        background-color 200ms linear;
 }
 
 .button:focus,
 .button:hover {
     background-color: var(--button-color-hover);
+    scale: 110%;
 
 }
 
@@ -151,27 +195,26 @@ input[type='submit']:hover {
     aspect-ratio: 1/1;
 }
 
+
 .product-grid > div > img {
     width: 100%;
     height:  100%;
     object-fit: cover;
+    object-position: center;
+    transition: 
+        opacity 200ms ease,
+        scale 100ms ease
+        ;
 }
 .product-grid > div > img:hover {
     width: 100%;
     height:  100%;
     object-fit: cover;
     opacity: .5;
+    scale: 1.025;
 }
 
-ul a {
-    display: inline-block;
-    text-decoration: none;
-    padding: .25rem 1.5rem;
-}
 
-ul a:hover {
-    background-color: antiquewhite;
-}
 
 
 header {
