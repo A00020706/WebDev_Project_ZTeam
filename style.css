@@ -2,21 +2,6 @@
     box-sizing: border-box;
 }
 
-#mouse-follow {
-    position:fixed;
-    width: 5rem;
-    height: 5rem;
-    --bacdkground-color: blue;
-    z-index: 1;
-    bottom: 0;
-    left:0;
-
-    background-image: url("/images/cat-right.png");
-    background-repeat: no-repeat;
-    background-size: contain;
-    image-rendering: crisp-edges;
-}
-
 :root {
     /* Styling Variables*/
     --header-font: 'Unbounded', system-ui;
@@ -36,11 +21,6 @@
     /* Layout Variables*/
     --content-inline-size: 50rem;
     --title-inline-offset: calc((100vw - var(--content-inline-size)) / 2);
-}
-
-.accent {
-    --text-color: black;
-    --background-color: var(--accent-color);
 }
 
 body {
@@ -86,6 +66,27 @@ h3 {
     font-family: var(--header-font);
 }
 
+h2::before {
+    content: '';
+    display:inline-block;
+    inline-size: .15em;
+    block-size: 1em;
+    margin-inline-end: .25em;
+    background-color: var(--text-color);
+    transition: 
+    inline-size 100ms ease,
+    block-size 100ms ease;
+}
+
+
+
+img {
+    display: inline-block;
+    width: 100%;
+    height: auto;
+}
+
+
 details {
     background-color: var(--accent-color);
     padding: .5rem;
@@ -100,17 +101,7 @@ details > p {
     margin: 0;
 }
 
-h2::before {
-    content: '';
-    display:inline-block;
-    inline-size: .15em;
-    block-size: 1em;
-    margin-inline-end: .25em;
-    background-color: var(--text-color);
-    transition: 
-    inline-size 100ms ease,
-    block-size 100ms ease;
-}
+
 
 section:has(*:hover) h2::before {
     inline-size: 1em;
@@ -253,12 +244,25 @@ header p {
     
 }
 
+textarea {
+    resize: none;
+}
+
+.error {
+    color: red;
+    padding-left: 1rem;
+}
 
 .hero {
     padding: 0;
     position:relative;
     height: 50svh;
 
+}
+.hero-short {
+    padding: 0;
+    position:relative;
+    height: 20svh;
 }
 
 .hero > img {
@@ -290,13 +294,28 @@ nav {
     background-color: rgb(252, 199, 234);
 }
 
-img {
-    display: inline-block;
-    width: 100%;
-    height: auto;
-}
-
 .icon {
     width: 3rem;
 }
 
+
+
+#mouse-follow {
+    position:fixed;
+    width: 5rem;
+    height: 5rem;
+    --bacdkground-color: blue;
+    z-index: 1;
+    bottom: 0;
+    left:0;
+
+    background-image: url("/images/cat-right.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    image-rendering: crisp-edges;
+}
+
+.accent {
+    --text-color: black;
+    --background-color: var(--accent-color);
+}

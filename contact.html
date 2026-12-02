@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Anime Haven - Contact</title>
+        <meta charset="UTF-8">  
+        <meta name="description" content="Anime haven website full of products and anime merch">
+        <meta name="viewport" content="width=device-width, initial-scale:1.0">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+        
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body class="page-layout">
+        <script src="form.js" defer></script> 
+        <div>
+
+
+            <header class="hero-short">
+                <div>
+                    <img class="icon" 
+                        src="https://upload.wikimedia.org/wikipedia/commons/1/17/Dibujo-20-2.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
+                        alt="Small Icon of Anime">
+
+                    <div class="hero-content">
+                        <h1>Anime Haven</h1>
+                        <p>For all things Anime</p>
+                    </div>
+                </div>
+            </header>
+            <nav>
+                <div class="content">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+
+        <main>
+            <section class="contact-section">
+                <div class="content">
+                    <br>
+                    <h2>Contact Form</h2>
+                    <p>Fill out the details below and we'll be back with you as soon as possible ^^</p>
+                    <form id="contact-form" onsubmit="validateForm()">
+                        <div class="split">
+                            <div class="form-group">
+                                <label for="fname">* First Name<span class="error" id="fname-error"></span></label>
+                                <input type="text" id="fname" name="fname" placeholder="Mary">
+                            </div>
+                            <div class="form-group">
+                                <label for="lname">* Last Name<span class="error" id="lname-error"></span></label>
+                                <input type="text" id="lname" name="lname" placeholder="Jane">
+                            
+                            </div>
+                        </div>
+
+
+                        </select>
+                        <div class="form-group">
+                            <label for="email">* Your Email</label><span class="error" id="em-error"></span>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required
+                                placeholder="MaryJane@example.com"
+                                >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="number">Your Phone Number (Optional)<span class="error" id="number-error"></span></label>
+                            <input type="text" id="number" name="number">
+                        </div>
+
+                        
+                        <div class="form-group">
+                            <label for="contact-method">* How do you want to be contacted?<span class="error" id="contact-method-error"></span></label>
+                            <select name="contact-method" id="contact-method">
+                                <option value="none">None</option>
+                                <option value="email">Email</option>
+                                <option value="phone">Phone</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message<span class="error" id="message-error"></span></label>
+                            <textarea id="message" name="message" rows="10"></textarea>
+                        </div>
+
+
+
+                        <div class="form-group">
+                            <input type="submit" value="Submit">
+                        </div>
+                    </form>
+                    <br>
+                </div>
+            </section>
+        </main>
+
+
+    </body>
+</html>
